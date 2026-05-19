@@ -752,7 +752,7 @@ async function search() {
                     <div class="flex h-full">
                         ${hasCover ? `
                         <div class="relative flex-shrink-0 search-card-img-container">
-                            <img src="${item.vod_pic && item.vod_pic.startsWith('http:') ? 'https://YOUR-WORKER.workers.dev/?url=' + encodeURIComponent(item.vod_pic) : item.vod_pic}" alt="${safeName}"
+                            <img src="${item.vod_pic && item.vod_pic.startsWith('http:') ? 'cold-bar-6043.dexrrick-goh.workers.dev' + encodeURIComponent(item.vod_pic) : item.vod_pic}" alt="${safeName}"
                                  class="h-full w-full object-cover transition-transform hover:scale-110" 
                                  onerror="this.onerror=null; this.style.display='none';" 
                                  loading="lazy">
